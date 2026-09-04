@@ -4,8 +4,8 @@ Two TikZ drawings and everything needed to rebuild them:
 
 | source                  | output            | used by                   |
 |-------------------------|-------------------|---------------------------|
-| `OSCAR-overview.tex`    | `.pdf` and `.svg` | `about.md`                |
-| `OSCAR-organigram.tex`  | `.pdf` and `.svg` | talks; more technical     |
+| `OSCAR-overview.tex`    | `.pdf`, `.svg`, `.png` | `about.md`                |
+| `OSCAR-organigram.tex`  | `.pdf`, `.svg`, `.png` | talks; more technical     |
 
 The two are deliberately different in kind: the overview is the friendly
 picture, the organigram is the detailed one. Both stay.
@@ -14,8 +14,8 @@ picture, the organigram is the detailed one. Both stay.
     make clean      # LaTeX by-products
     make OSCAR-organigram.svg   # build the organigram SVG and its PDF prerequisite
     make OSCAR-overview.svg         # build the overview SVG and its PDF prerequisite
-    make OSCAR-organigram.png   # optional 300 dpi raster
-    make OSCAR-overview.png         # optional 300 dpi raster
+    make OSCAR-organigram.png   # 300 dpi raster
+    make OSCAR-overview.png         # 300 dpi raster
 
 Needs LuaLaTeX with TikZ and Fira Sans (TeX Live's `fira`), plus poppler
 (`pdftocairo`, `pdftoppm`).

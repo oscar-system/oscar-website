@@ -2,3 +2,5 @@
 *.log
 *.synctex.gz
 *.png
+!OSCAR-overview.png
+!OSCAR-organigram.png

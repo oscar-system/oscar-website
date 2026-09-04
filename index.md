@@ -100,6 +100,12 @@ If you use OSCAR in your work, please cite us! Details can be found on the [Citi
 
 The [OSCAR Shop](https://oscar-system.myspreadshop.de/) offers OSCAR shirts and other branded merchandise.
 
+---
+
+## 🎨 OSCAR Logos and Graphics
+
+Download [OSCAR logos and diagrams]({{ site.baseurl }}/marketing-material/) for talks, posters, and publications.
+
 ----
 
 ## 🏛 Funding
