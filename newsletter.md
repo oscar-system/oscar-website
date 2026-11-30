@@ -12,6 +12,8 @@ The OSCAR Newsletter is a low-traffic mailing list. It provides occasional updat
 * upcoming events, workshops, and coding sprints,
 * news from the wider OSCAR community.
 
+Send suggestions for the next newsletter to [news-submit@oscar-system.org](mailto:news-submit@oscar-system.org).
+
 ---
 
 ### Subscribe
