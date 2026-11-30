@@ -72,6 +72,7 @@ Add an entry to `_data/tutorials.yml` describing your tutorial. The entry should
 
 ## How to contribute a newsletter
 
+* In each issue’s “Get Involved” section, invite readers to send suggestions to [news-submit@oscar-system.org](mailto:news-submit@oscar-system.org).
 * Place the original HTML code in the `/newsletters` folder. Name the file according to its issue number (first newsletter `1.html`, second `2.html`, etc.).
 * Wrap the header of the HTML code in a link to [the newsletter overview](https://www.oscar-system.org/newsletter/), unless already done. For example, in the first newsletter:
 ```html
