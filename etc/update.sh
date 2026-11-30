@@ -32,4 +32,4 @@ python3 -m pip install --upgrade -r etc/requirements.txt
 ./etc/update_tutorials.py
 
 # run jekyll
-bundle exec jekyll build --config _config.yml,_config_production.yml -d ~/data/http
+JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config_production.yml -d ~/data/http
