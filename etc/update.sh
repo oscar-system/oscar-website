@@ -21,7 +21,7 @@ fi
 . .venv/bin/activate
 
 # install requirements for the python scripts
-python3 -m pip install -r etc/requirements.txt
+python3 -m pip install --upgrade --upgrade-strategy eager -r etc/requirements.txt
 
 # update tutorial information
 ./etc/update_tutorials.py
