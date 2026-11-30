@@ -504,7 +504,7 @@
   email: jordan@math.tu-berlin.de
   github: alexej-jordan
   website: https://www.tu.berlin/dmg/ueber-uns/team
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
 - name: Michael Joswig
@@ -1020,7 +1020,7 @@
   email: hans.schoenemann@math.rptu.de
   github: hannes14
   website: https://math.rptu.de/ags/agag/personen/mitglieder
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
   - oscar-system/Singular.jl
