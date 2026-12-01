@@ -116,6 +116,12 @@
   - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
+- name: Stewart Breier
+  email: 46344385+Salmon-Benedict@users.noreply.github.com
+  github: Salmon-Benedict
+  status: active
+  repos:
+  - thofma/Hecke.jl
 - name: Thomas Breuer
   affiliation: RWTH Aachen University
   email: thomas.breuer@math.rwth-aachen.de
