@@ -173,6 +173,8 @@ algebraic solving.
 
 🧮 **[OSCAR Shop](https://oscar-system.myspreadshop.de/)** – OSCAR shirts and other branded merchandise.
 
+🎨 **[OSCAR Logos and Graphics]({{ site.baseurl }}/marketing-material/)** – Official assets for talks, papers, posters, websites, and event announcements.
+
 🤝 **[Contact & Support]({{site.baseurl}}/contact-and-support/)** – Find ways to connect, ask questions, or get help.
 
 📰 **[Newsletter]({{ site.baseurl }}/newsletter/)** – Occasional updates about OSCAR releases, papers, events, and community news.

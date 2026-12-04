@@ -5,7 +5,7 @@
 
 FIGURES = OSCAR-organigram OSCAR-overview
 
-all: $(FIGURES:=.pdf) $(FIGURES:=.svg)
+all: $(FIGURES:=.pdf) $(FIGURES:=.svg) $(FIGURES:=.png)
 
 %.pdf: %.tex
 	lualatex -interaction=nonstopmode -halt-on-error $<
@@ -18,7 +18,7 @@ all: $(FIGURES:=.pdf) $(FIGURES:=.svg)
 	sed 's/\(<svg [^>]*\) width="[^"]*" height="[^"]*"/\1/' $@ > $@.tmp
 	mv $@.tmp $@
 
-# a raster, if one is ever needed: `make OSCAR-organigram.png`
+# 300 dpi raster downloads for the logos and graphics page.
 %.png: %.pdf
 	pdftoppm -png -singlefile -r 300 $< $(basename $@)
 

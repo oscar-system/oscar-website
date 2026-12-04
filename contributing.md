@@ -17,6 +17,7 @@ Currently, most developments and additions are coordinated via [GitHub](https://
 
 - [Report problems on GitHub]({{site.baseurl}}/contact-and-support#reporting-issues).
 - [Cite OSCAR]({{site.baseurl}}/credits/Citing-OSCAR) if you used it in your research.
+- Introduce OSCAR in a talk or poster using the [OSCAR logos and diagrams]({{ site.baseurl }}/marketing-material/).
 - [Improve tutorials]({{site.baseurl}}/contributing#contributing-tutorials) to help others learn to use OSCAR.
 - [Suggest new publications]({{site.baseurl}}/contributing#contributing-publications) for our [Bibliography]({{site.baseurl}}/credits/bibliography).
 - [Develop software projects]({{site.baseurl}}/contributing#contributing-software-projects--friends-of-oscar) that complement OSCAR — see [Friends of OSCAR](https://github.com/oscar-system/FriendsOfOscar).
