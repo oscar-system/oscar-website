@@ -455,7 +455,7 @@
   affiliation: Otto-von-Guericke University
   email: anna.hofer@ovgu.de
   github: annahofer00
-  status: active
+  status: retired
   comment: Co-author of commit fbc743b6a976c2338c4a09f647088e29791b2cbd
   repos:
   - oscar-system/Oscar.jl
