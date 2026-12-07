@@ -11,3 +11,6 @@ updates:
       interval: "weekly"
     allow:
       - dependency-type: "all"
+    groups:
+      gems:
+        patterns: ["*"]

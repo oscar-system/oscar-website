@@ -104,15 +104,11 @@ following as root:
 - Ubuntu or Debian VM
 - Python 3 with pip (`apt install python3 python3-pip`)
 - Apache 2 (`apt install apache2`)
-- Ruby 3.2 or newer with development headers (CI uses Ruby 3.3) and the Bundler version
-  listed under `BUNDLED WITH` in `Gemfile.lock`
+- Ruby matching `.ruby-version`, with development headers, and Bundler
 - PHP (only for the webhook) (`apt install libapache2-mod-php ; a2enmod php7.4`)
 
 CI and the server install the gems pinned in `Gemfile.lock`. Dependabot
-checks for gem updates weekly. To change the Bundler version, run
-`bundle update --bundler=VERSION` in a development checkout and commit the
-updated lockfile. If the service needs that version installed, use
-`gem install bundler -v VERSION` for the account running the deployment.
+groups available gem version updates into one weekly pull request.
 
 ## Further steps as `root`
 
