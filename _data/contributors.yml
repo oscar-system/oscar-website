@@ -102,7 +102,7 @@
   email: jens.brandt@rwth-aachen.de
   github: flyingapfopenguin
   website: https://www.math.rwth-aachen.de/~Jens.Brandt/
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
