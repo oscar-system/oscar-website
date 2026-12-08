@@ -104,9 +104,11 @@ following as root:
 - Ubuntu or Debian VM
 - Python 3 with pip (`apt install python3 python3-pip`)
 - Apache 2 (`apt install apache2`)
-- Ruby 2.7 or newer, including development headers, and bundler (`apt-get install bundler`)
+- Ruby matching `.ruby-version`, with development headers, and Bundler
 - PHP (only for the webhook) (`apt install libapache2-mod-php ; a2enmod php7.4`)
 
+CI and the server install the gems pinned in `Gemfile.lock`. Dependabot
+groups available gem version updates into one weekly pull request.
 
 ## Further steps as `root`
 
