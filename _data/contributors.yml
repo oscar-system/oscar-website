@@ -336,7 +336,7 @@
   email: mfranz@uwo.ca
   github: matthias314
   website: https://www.math.uwo.ca/faculty/franz/
-  status: active
+  status: retired
   repos:
   - oscar-system/Singular.jl
 - name: Anne Frühbis-Krüger
@@ -429,7 +429,7 @@
   affiliation: University of Copenhagen
   email: atahanahaznedar@gmail.com
   github: atahan2000
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
 - name: Florian Heiderich
@@ -898,6 +898,12 @@
   - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
+- name: Evgeny Zaprudnov
+  email: evgeniyzaprudnov@gmail.com
+  github: RFT-SIRM
+  status: active
+  repos:
+  - oscar-system/Oscar.jl
 - name: Morgan Rodgers
   affiliation: University of Kaiserslautern-Landau
   email: morgan.rodgers@rptu.de
