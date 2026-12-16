@@ -898,12 +898,6 @@
   - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
-- name: Evgeny Zaprudnov
-  email: evgeniyzaprudnov@gmail.com
-  github: RFT-SIRM
-  status: active
-  repos:
-  - oscar-system/Oscar.jl
 - name: Morgan Rodgers
   affiliation: University of Kaiserslautern-Landau
   email: morgan.rodgers@rptu.de
@@ -1247,3 +1241,9 @@
   - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
+- name: Evgeny Zaprudnov
+  email: evgeniyzaprudnov@gmail.com
+  github: RFT-SIRM
+  status: active
+  repos:
+  - oscar-system/Oscar.jl
