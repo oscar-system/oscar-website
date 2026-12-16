@@ -37,6 +37,11 @@ The latest stable release, **OSCAR v{{ site.data.release.version }}**, is offici
 
 ---
 
+## Optional: Running Tutorials Locally with IJulia
+
+To run tutorial notebooks locally, follow the [IJulia installation guide](https://ijulia.org/stable/manual/installation/).
+You can also [use OSCAR in your browser]({{site.baseurl}}/try-online/).
+
 ## Advanced Installation Instructions
 
 It is possible to install OSCAR and its cornerstones only once on your system,
