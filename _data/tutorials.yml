@@ -213,4 +213,4 @@
   thumbnail: Cryptography.png
   topic: Cryptography
   title: Post-quantum cryptography in OSCAR
-  test_status: cancelled
+  test_status: success
