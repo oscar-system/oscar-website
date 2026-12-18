@@ -205,3 +205,12 @@
   topic: Mascot Videos
   title: OSCAR mascot videos – hands-on code
   test_status: success
+- filename: PostQuantumCryptography
+  author: The OSCAR team
+  branch: master
+  last_modified: December 16, 2026
+  repository: oscar-system/OSCARBinder
+  thumbnail: Cryptography.png
+  topic: Cryptography
+  title: Post-quantum cryptography in OSCAR
+  test_status: success
