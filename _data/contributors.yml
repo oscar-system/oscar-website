@@ -529,6 +529,11 @@
   status: retired
   repos:
   - oscar-system/Oscar.jl
+- name: KainanP
+  github: KainanP
+  status: active
+  repos:
+  - thofma/Hecke.jl
 - name: Marek Kaluba
   affiliation: KIT Karlsruhe
   email: kalamar@mailbox.org
