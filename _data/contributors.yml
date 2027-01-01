@@ -97,6 +97,7 @@
   - thofma/Hecke.jl
   - oscar-system/Oscar.jl
   - Nemocas/Nemo.jl
+  - Nemocas/AbstractAlgebra.jl
 - name: Jens Brandt
   affiliation: RWTH Aachen University
   email: jens.brandt@rwth-aachen.de
